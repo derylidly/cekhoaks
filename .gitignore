@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log
+
+# WhatsApp session (jangan commit ke GitHub!)
+bot_wa/wa_session/
+bot_wa/.wwebjs_auth/
+bot_wa/.wwebjs_cache/
+
+# OS
+.DS_Store
+Thumbs.db 
